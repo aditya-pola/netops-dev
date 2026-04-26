@@ -1,0 +1,8 @@
+{
+  "training_loss": 0.14645264425004523,
+  "eval_loss": 0.018867922946810722,
+  "elapsed_seconds": 1349.3897788524628,
+  "total_steps": 120,
+  "model": "unsloth/Qwen3-4B",
+  "run_dir": "training/runs/sft/20260425_130020"
+}

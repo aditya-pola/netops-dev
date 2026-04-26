@@ -1,0 +1,9 @@
+# Training dependencies (single GPU, LoRA)
+torch>=2.0
+transformers>=4.40
+trl>=0.8
+peft>=0.10
+unsloth
+accelerate
+datasets
+bitsandbytes

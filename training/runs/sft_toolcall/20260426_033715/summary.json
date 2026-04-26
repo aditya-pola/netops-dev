@@ -1,0 +1,9 @@
+{
+  "training_loss": 0.1022290342565005,
+  "eval_loss": 0.014922278933227062,
+  "elapsed_seconds": 2584.6370401382446,
+  "total_steps": 120,
+  "model": "Qwen/Qwen3-1.7B",
+  "format": "tool_calling",
+  "run_dir": "training/runs/sft_toolcall/20260426_033715"
+}

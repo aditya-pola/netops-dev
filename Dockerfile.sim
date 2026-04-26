@@ -1,0 +1,32 @@
+FROM python:3.11-slim
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl socat openssh-client iproute2 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir \
+    "openenv-core>=0.2.1" \
+    "pydantic>=2.0" \
+    "uvicorn[standard]" \
+    fastapi \
+    "mako>=1.1,<1.2" \
+    mininet
+
+WORKDIR /app
+COPY server/ /app/server/
+COPY vendor/ipmininet/ipmininet /usr/local/lib/python3.11/site-packages/ipmininet
+COPY models.py client.py openenv.yaml pyproject.toml __init__.py /app/
+
+ENV NETOPS_SIM=1
+ENV PORT=7860
+EXPOSE 7860 8000
+
+COPY server/start_sim.sh /app/start_sim.sh
+RUN chmod +x /app/start_sim.sh
+
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+    CMD curl -f http://localhost:${PORT:-7860}/health || exit 1
+
+CMD ["/app/start_sim.sh"]

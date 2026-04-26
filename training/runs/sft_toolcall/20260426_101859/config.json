@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "train_data": "distillation/data/train.jsonl",
+  "val_data": "distillation/data/val.jsonl",
+  "epochs": 10,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "effective_batch_size": 8,
+  "lr": 0.0002,
+  "max_length": 16384,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "warmup_steps": 10,
+  "load_in_4bit": false,
+  "seed": 42,
+  "git_hash": "003f957",
+  "timestamp": "20260426_101859",
+  "run_dir": "training/runs/sft_toolcall/20260426_101859",
+  "format": "tool_calling",
+  "cuda_visible_devices": "2"
+}

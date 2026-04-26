@@ -1,0 +1,22 @@
+{
+  "model": "unsloth/Qwen3-4B",
+  "train_data": "training/data/sft_train_split.jsonl",
+  "val_data": "training/data/sft_val.jsonl",
+  "epochs": 3,
+  "batch_size": 2,
+  "grad_accum": 4,
+  "effective_batch_size": 8,
+  "lr": 0.0002,
+  "max_seq_length": 4096,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "warmup_steps": 10,
+  "load_in_4bit": true,
+  "seed": 42,
+  "git_hash": "3f09d10",
+  "timestamp": "20260425_130020",
+  "run_dir": "training/runs/sft/20260425_130020",
+  "cuda_visible_devices": "2",
+  "trainable_params": 66060288,
+  "total_params": 2574646784
+}

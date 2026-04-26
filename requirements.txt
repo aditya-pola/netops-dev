@@ -1,0 +1,9 @@
+# NetOps environment + frontend
+gradio>=6.0
+pydantic>=2.0
+openenv-core>=0.2.0
+numpy
+pandas
+pyyaml
+requests
+tqdm
