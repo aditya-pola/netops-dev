@@ -11,7 +11,7 @@ tags:
   - networking
   - simulation
   - agents
-short_description: RL environment for autonomous network fault diagnosis and repair
+short_description: An RL gym where language models learn to be network engineers
 pinned: true
 ---
 
